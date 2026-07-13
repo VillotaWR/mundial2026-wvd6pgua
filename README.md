@@ -1,1 +1,0 @@
-# mundial2026-wvd6pgua
